@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="Keyboo/Assets.xcassets/AppIcon.appiconset/512.png" alt="Meecanico app icon" width="160">
-</p>
+<img src=".github/readme-icon.png" alt="Meecanico app icon" width="160">
 
 # Meecanico
 
