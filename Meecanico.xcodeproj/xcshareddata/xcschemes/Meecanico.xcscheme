@@ -18,7 +18,7 @@
                BlueprintIdentifier = "CED40E002FC065830074DB45"
                BuildableName = "Meecanico.app"
                BlueprintName = "Meecanico"
-               ReferencedContainer = "container:Keyboo.xcodeproj">
+               ReferencedContainer = "container:Meecanico.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -32,7 +32,7 @@
                BlueprintIdentifier = "CED40E102FC065840074DB45"
                BuildableName = "MeecanicoTests.xctest"
                BlueprintName = "MeecanicoTests"
-               ReferencedContainer = "container:Keyboo.xcodeproj">
+               ReferencedContainer = "container:Meecanico.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -52,7 +52,7 @@
                BlueprintIdentifier = "CED40E102FC065840074DB45"
                BuildableName = "MeecanicoTests.xctest"
                BlueprintName = "MeecanicoTests"
-               ReferencedContainer = "container:Keyboo.xcodeproj">
+               ReferencedContainer = "container:Meecanico.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -74,7 +74,7 @@
             BlueprintIdentifier = "CED40E002FC065830074DB45"
             BuildableName = "Meecanico.app"
             BlueprintName = "Meecanico"
-            ReferencedContainer = "container:Keyboo.xcodeproj">
+            ReferencedContainer = "container:Meecanico.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -91,7 +91,7 @@
             BlueprintIdentifier = "CED40E002FC065830074DB45"
             BuildableName = "Meecanico.app"
             BlueprintName = "Meecanico"
-            ReferencedContainer = "container:Keyboo.xcodeproj">
+            ReferencedContainer = "container:Meecanico.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

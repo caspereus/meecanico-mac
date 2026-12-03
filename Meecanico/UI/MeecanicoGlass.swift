@@ -1,6 +1,6 @@
 import SwiftUI
 
-enum KeybooGlass {
+enum MeecanicoGlass {
     static let cardCornerRadius: CGFloat = 10
     static let cardPadding: CGFloat = 14
     static let containerSpacing: CGFloat = 20

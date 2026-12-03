@@ -31,10 +31,10 @@ Requires macOS 26.3 or later and Xcode.
 ```bash
 git clone https://github.com/caspereus/meecanico-mac.git
 cd meecanico-mac
-open Keyboo.xcodeproj
+open Meecanico.xcodeproj
 ```
 
-Select the **Meecanico** scheme and press **Run**. The project keeps its former name, Keyboo.
+Select the **Meecanico** scheme and press **Run**.
 
 To package a DMG, run `Scripts/create-dmg.sh`. See [CHANGELOG.md](CHANGELOG.md) for release notes.
 

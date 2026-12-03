@@ -7,8 +7,8 @@ struct GlassCard<Content: View>: View {
         VStack(alignment: .leading, spacing: 12) {
             content
         }
-        .padding(KeybooGlass.cardPadding)
+        .padding(MeecanicoGlass.cardPadding)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .glassEffect(KeybooGlass.cardStyle, in: KeybooGlass.cardShape)
+        .glassEffect(MeecanicoGlass.cardStyle, in: MeecanicoGlass.cardShape)
     }
 }

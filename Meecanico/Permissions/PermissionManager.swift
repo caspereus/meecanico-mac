@@ -6,7 +6,7 @@ import Foundation
 
 /// Manages Input Monitoring permission required for global keyboard listening.
 ///
-/// Privacy: Keyboo only reads virtual key codes via CGEventTap to trigger sound playback.
+/// Privacy: Meecanico only reads virtual key codes via CGEventTap to trigger sound playback.
 /// It never captures, stores, or transmits typed characters or text content.
 /// No network calls. No analytics. No logging of key presses.
 @MainActor

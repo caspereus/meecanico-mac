@@ -40,7 +40,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SCHEME="Meecanico"
 APP_NAME="Meecanico"
-PBXPROJ="$ROOT/Keyboo.xcodeproj/project.pbxproj"
+PBXPROJ="$ROOT/Meecanico.xcodeproj/project.pbxproj"
 CHANGELOG="$ROOT/CHANGELOG.md"
 EXPECTED_BRANCH="main"
 

@@ -56,7 +56,7 @@ final class KeyboardEventMonitor {
         let thread = Thread { [weak self] in
             self?.runEventTap(on: Thread.current)
         }
-        thread.name = "Keyboo.EventTap"
+        thread.name = "Meecanico.EventTap"
         tapThread = thread
         stateLock.unlock()
 

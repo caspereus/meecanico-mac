@@ -41,8 +41,8 @@ echo "Versioning"
 echo "----------"
 marketing=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$PLIST")
 build=$(/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$PLIST")
-pbx_marketing=$(grep -m1 'MARKETING_VERSION = ' "$ROOT/Keyboo.xcodeproj/project.pbxproj" | sed 's/.*= //;s/;//')
-pbx_build=$(grep -m1 'CURRENT_PROJECT_VERSION = ' "$ROOT/Keyboo.xcodeproj/project.pbxproj" | sed 's/.*= //;s/;//')
+pbx_marketing=$(grep -m1 'MARKETING_VERSION = ' "$ROOT/Meecanico.xcodeproj/project.pbxproj" | sed 's/.*= //;s/;//')
+pbx_build=$(grep -m1 'CURRENT_PROJECT_VERSION = ' "$ROOT/Meecanico.xcodeproj/project.pbxproj" | sed 's/.*= //;s/;//')
 
 echo "  Version: $marketing ($build)"
 if [[ "$marketing" == "$pbx_marketing" && "$build" == "$pbx_build" ]]; then
@@ -78,7 +78,7 @@ profiles=(
 )
 missing_profiles=0
 for profile in "${profiles[@]}"; do
-  count=$(find "$ROOT/Keyboo/Resources/Sounds/$profile" -name "*.wav" 2>/dev/null | wc -l | tr -d ' ')
+  count=$(find "$ROOT/Meecanico/Resources/Sounds/$profile" -name "*.wav" 2>/dev/null | wc -l | tr -d ' ')
   if [[ "$count" -lt 6 ]]; then
     bad "Profile '$profile' has $count/6 source WAV files"
     missing_profiles=$((missing_profiles + 1))

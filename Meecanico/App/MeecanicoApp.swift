@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct KeybooApp: App {
+struct MeecanicoApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @ObservedObject private var settings = AppSettings.shared
 
