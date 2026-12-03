@@ -59,7 +59,7 @@ bundle_id=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$PLIST")
 lsui=$(/usr/libexec/PlistBuddy -c "Print :LSUIElement" "$PLIST")
 
 [[ "$display_name" == "Meecanico" ]] && ok "Display name is Meecanico" || bad "Display name is '$display_name', expected Meecanico"
-[[ "$bundle_id" == "com.Keyboo" ]] && ok "Bundle ID is com.Keyboo" || note "Bundle ID is '$bundle_id'"
+[[ "$bundle_id" == "com.meecanico.app" ]] && ok "Bundle ID is com.meecanico.app" || note "Bundle ID is '$bundle_id'"
 [[ "$lsui" == "true" ]] && ok "LSUIElement enabled (menu bar only)" || bad "LSUIElement is not true"
 
 if /usr/libexec/PlistBuddy -c "Print :NSListenEventUsageDescription" "$PLIST" > /dev/null 2>&1; then

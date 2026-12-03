@@ -7,18 +7,18 @@ final class AppSettings: ObservableObject {
     static let shared = AppSettings()
 
     private enum Keys {
-        static let isEnabled = "keyboo.isEnabled"
-        static let selectedProfile = "keyboo.selectedProfile"
-        static let launchAtLogin = "keyboo.launchAtLogin"
-        static let enableSound = "keyboo.enableSound"
-        static let enableVisualizer = "keyboo.enableVisualizer"
-        static let visualizerRequiresExplicitOptIn = "keyboo.visualizerRequiresExplicitOptIn"
-        static let visualizerPosition = "keyboo.visualizerPosition"
-        static let legacyMenuBarPosition = "keyboo.menuBarPosition"
-        static let visualizerTheme = "keyboo.visualizerTheme"
-        static let hasCompletedPermissionOnboarding = "keyboo.hasCompletedPermissionOnboarding"
-        static let outputVolume = "keyboo.outputVolume"
-        static let enableSpatialAudio = "keyboo.enableSpatialAudio"
+        static let isEnabled = "meecanico.isEnabled"
+        static let selectedProfile = "meecanico.selectedProfile"
+        static let launchAtLogin = "meecanico.launchAtLogin"
+        static let enableSound = "meecanico.enableSound"
+        static let enableVisualizer = "meecanico.enableVisualizer"
+        static let visualizerRequiresExplicitOptIn = "meecanico.visualizerRequiresExplicitOptIn"
+        static let visualizerPosition = "meecanico.visualizerPosition"
+        static let legacyMenuBarPosition = "meecanico.menuBarPosition"
+        static let visualizerTheme = "meecanico.visualizerTheme"
+        static let hasCompletedPermissionOnboarding = "meecanico.hasCompletedPermissionOnboarding"
+        static let outputVolume = "meecanico.outputVolume"
+        static let enableSpatialAudio = "meecanico.enableSpatialAudio"
     }
 
     @Published var isEnabled: Bool {
